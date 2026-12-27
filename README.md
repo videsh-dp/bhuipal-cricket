@@ -1,6 +1,6 @@
-# Buimpal Gully Cricket
+# Bhuipal Gully Cricket
 
-2 overs. 3 wickets. No LBW, only fights. Gully cricket on the Buimpal ground.
+2 overs. 3 wickets. No LBW, only fights. Gully cricket on the Bhuipal ground.
 
 Play: https://videsh-dp.github.io/bhuipal-cricket/
 
