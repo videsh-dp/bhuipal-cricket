@@ -1,0 +1,29 @@
+{
+ "name": "Bhuipal Gully Cricket",
+ "short_name": "Gully Cricket",
+ "id": "/bhuipal-cricket/",
+ "start_url": "/bhuipal-cricket/",
+ "scope": "/bhuipal-cricket/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "theme_color": "#1f5a3c",
+ "background_color": "#1f5a3c",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-mask-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
